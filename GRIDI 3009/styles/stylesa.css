@@ -1,0 +1,116 @@
+:root {
+--cor1: #f8452e;
+--cor2: #538fdd;
+--cor3: #c29266;
+--cor4: #6c38fa;
+--cor5: #424fc4;
+--cor6: #323b6b;
+--cor7: #813821;
+--cor8: #18a313;
+--cor9: #703b09;
+--cor10:#516444;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(6, 200px);
+    grid-template-rows: repeat(7, 150px) ;
+    gap: 2px;
+    text-align: center;
+    border: solid 5px rgb(39, 33, 33);
+    }
+div{
+    
+    align-content: center;
+    border-bottom-left-radius:10px ;
+
+        }
+.box1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    background-color: var(--cor1);
+}
+.box2{
+    grid-column: 2/3;
+    grid-row: 1/2;
+    background-color: var(--cor2);
+}
+.box3{
+    grid-column: 3/4;
+    grid-row: 1/2;
+    background-color: var(--cor3);
+}
+.box4{
+    grid-column: 4/5;
+    grid-row: 1/2;
+    background-color: var(--cor4);
+}
+.box5{
+    grid-column: 5/6;
+    grid-row: 1/2;
+    background-color: var(--cor5);
+}
+.box6{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: var(--cor6);
+}
+.box7{
+    grid-column: 2/4;
+    grid-row: 2/4;
+    background-color: var(--cor7);
+}
+.box8{
+    grid-column: 4/5;
+    grid-row: 2/3;
+    background-color: var(--cor8);
+}
+.box9{
+    grid-column: 4/6;
+    grid-row: 3/5;
+    background-color: var(--cor1);
+}
+.box10{
+    grid-column: 1/2;
+    grid-row: 4/5;
+    background-color: var(--cor6);
+}
+.box11{
+    grid-column: 2/3;
+    grid-row: 4/5;
+    background-color: var (--cor2);
+}
+.box12{
+    grid-column: 3/2;
+    grid-row: 4/5;
+    background-color: var(--cor3);
+}
+.box13{
+    grid-column: 1/2;
+    grid-row: 5/6;
+    background-color: var(--cor3);
+}
+.box14{
+    grid-column: 2/3;
+    grid-row: 5/6;
+    background-color: var(--cor3);
+}
+.box15{
+    grid-column: 3/4;
+    grid-row: 5/6;
+    background-color: var(--cor8);
+}
+.box16{
+    grid-column: 4/5;
+    grid-row: 5/6;
+    background-color: var(--cor10);
+}
+.box17{
+    grid-column: 5/6;
+    grid-row: 5/6;
+    background-color: var(--cor4);
+}
+.box18{
+    grid-column: 1/2;
+    grid-row: 6/7;
+    background-color: var(--cor9);
+}
